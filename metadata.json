@@ -1,0 +1,6 @@
+{
+  "name": "Aprende Español - En la Ciudad",
+  "description": "An interactive Spanish-Armenian A1 present tense learning app with click-to-translate stories, text-based quizzes, and a 3D two-player board game.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
